@@ -1,2 +1,25 @@
-# random-number
-Made for a project to choose random number
+# Практика Python: рекурсия и ООП
+
+Теория и упражнения по курсу ITI0102. Для запуска нужен Python 3.10 или новее. Все проверки используют стандартную библиотеку.
+
+| Раздел | Содержание |
+| --- | --- |
+| [Рекурсия, неделя 10](codex_recur/README.md) | Базовый случай, рекурсивный шаг, обход деревьев и шесть заданий с проверками |
+| [Практика по рекурсии](recursion_practice/) | 40 задач от простых вызовов до вложенных структур и поиска с возвратом |
+| [ООП, недели 12–14](codex_oop/README.md) | Классы, композиция, JSON, наследование, полиморфизм и исключения |
+| [Практика по ООП](oop_practice/) | 13 заданий на работу с объектами, сохранение в JSON и исправление ошибок |
+
+## Запуск заданий
+
+Открой файл упражнения в PyCharm или запусти его из корня репозитория. Например:
+
+```bash
+python3 codex_recur/tasks.py
+python3 recursion_practice/01_easy.py
+python3 codex_oop/week12.py
+python3 oop_practice/01_easy.py
+```
+
+В `codex_recur` и `codex_oop` проверки запускаются через `unittest`. Чтобы запустить одну проверку, передай её имя, например `python3 codex_oop/week12.py PracticeTests.test_01_lamp`.
+
+В `recursion_practice` и `oop_practice` в конце файлов есть примеры с ожидаемыми результатами. Реализуй заготовки с `pass` или `raise NotImplementedError` по условиям заданий. В [задании на отладку](oop_practice/05_fix_bugs.py) исправь ошибки в готовом коде.
